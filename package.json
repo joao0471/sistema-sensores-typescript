@@ -1,0 +1,21 @@
+{
+  "name": "sistema-sensores-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joao0471/sistema-sensores-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/joao0471/sistema-sensores-typescript/issues"
+  },
+  "homepage": "https://github.com/joao0471/sistema-sensores-typescript#readme"
+}
